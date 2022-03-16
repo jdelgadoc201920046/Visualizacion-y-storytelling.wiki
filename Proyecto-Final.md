@@ -6,7 +6,7 @@ En este sitio podrás encontrar toda la documentación referente al proyecto del
 
 1. Portal web: [Entendiendo los resultados Icfes Saber 11](https://jdelgadoc201920046.github.io/Visualizacion-y-storytelling/)
 
-2. Documento descargable: (pendiente enlace)
+2. Documento descargable: [Documento pdf](https://github.com/jdelgadoc201920046/Visualizacion-y-storytelling/blob/main/Documentacion%20Proyecto%20Final%20Visualizacion%20y%20Storytelling.pdf)
 
 3. Pitch: (pendiente enlace)
 
@@ -44,6 +44,8 @@ La base de datos usada en este ejercicio muestra la información de 1.021.755 es
 
 En cuanto al modelamiento de datos, se utilizó el lenguaje de programación Python, específicamente las librerías de Pandas, para cargar la información de varios archivos de texto (un archivo por cada periodo de resultados) y consolidarlos en una sola base. 
  
+<img src="https://github.com/jdelgadoc201920046/Visualizacion-y-storytelling/blob/main/Captura%20de%20Pantalla%202022-03-16%20a%20la(s)%202.18.17%20p.m..png" width="200">
+
 Para una mejor comprensión de la información se modelaron las siguientes columnas: 
 
 * FAMI_EDUCACIONPADRE: se recategorizaron las respuestas para que solo quedara la información del máximo nivel de escolaridad y así poder mejorar la legibilidad de estos datos 
@@ -59,13 +61,17 @@ La visualización se desarrolló en PowerBI, una vez preprocesada las bases de d
 * Características del colegio 
  
 El desarrollo se hizo en la aplicación de escritorio y fue publicada en el servidor de PowerBI el cual nos proporciona el enlace para ingresar desde cualquier navegador y utilizarlo como insumo para la última fase de publicación de resultados, la visualización tuvo como enfoque la calificación promedio global en la prueba Icfes, esta variable se combinó con las otras para darnos una historia en como las demás influían en ella.   
+<img src = "https://github.com/jdelgadoc201920046/Visualizacion-y-storytelling/blob/main/Captura%20de%20Pantalla%202022-03-16%20a%20la(s)%202.18.28%20p.m..png" width="200">
 
 ### Publicación de resultados
 Para la publicación de resultados se utilizó la plataforma de GitHub Pages el cual permite un hosting para repositorios con los requerimientos de espacio en la nube necesarios para el proyecto.  
  
+<img src = "https://github.com/jdelgadoc201920046/Visualizacion-y-storytelling/blob/main/Captura%20de%20Pantalla%202022-03-16%20a%20la(s)%202.18.41%20p.m..png" width="200">
+
 La tecnología a utilizar es el framework Bootstrap que está basado en HTML, css y Javascript. Para los componentes visuales principales diseñados en PowerBI se utilizaron secciones embebidas (iframe) para insertar convenientemente el reporte según el contenido de la sección. 
  
- 
+<img src = "https://github.com/jdelgadoc201920046/Visualizacion-y-storytelling/blob/main/Captura%20de%20Pantalla%202022-03-16%20a%20la(s)%202.18.55%20p.m..png" width="200">
+
 El repositorio de versiones de la página se encuentra alojado también en GitHub y puede encontrar se en el siguiente enlace: 
 https://github.com/jdelgadoc201920046/Visualizacion-y-storytelling 
  
