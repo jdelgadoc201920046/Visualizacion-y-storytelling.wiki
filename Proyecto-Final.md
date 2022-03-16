@@ -8,7 +8,7 @@ En este sitio podrás encontrar toda la documentación referente al proyecto del
 
 2. Documento descargable: [Documento pdf](https://github.com/jdelgadoc201920046/Visualizacion-y-storytelling/blob/main/Documentacion%20Proyecto%20Final%20Visualizacion%20y%20Storytelling.pdf)
 
-3. Pitch: (pendiente enlace)
+3. Pitch: [Video youtube](https://www.youtube.com/watch?v=gNkJHvSj8a0)
 
 ## Estructura del proyecto
 
